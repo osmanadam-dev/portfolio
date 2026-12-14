@@ -1,4 +1,4 @@
-# My-portofolio
+# Portfolio
 A personal portfolio website for Osman Adam, a junior web developer based in Pau, France. It showcases his professional profile, skills, and three main projects (Orthalist, a dashboard template, and a WhatsApp contact form) with case study pages for each.
 
 ### Stack
@@ -33,8 +33,8 @@ Since this is a static site, just open `index.html` in a browser:
 
 ```bash
 # Clone and open locally
-git clone https://github.com/osmanadam-dev/My-portofolio
-cd My-portofolio
+git clone https://github.com/osmanadam-dev/portfolio
+cd portfolio
 open index.html
 # or just open it in your browser directly
 
