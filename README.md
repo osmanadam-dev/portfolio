@@ -49,5 +49,5 @@ No build process, server, or dependencies required—the site runs directly in t
 
 **Osman Adam**
 - GitHub: [@osmanadam-dev](https://github.com/osmanadam-dev)
-- Portfolio: [lnk.bio/osmanadam-dev](https://lnk.bio/osmanadam-dev)
+- Portfolio: [osmanadam-dev.github.io/portfolio](https://osmanadam-dev.github.io/portfolio/)
 
