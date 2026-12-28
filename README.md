@@ -1,5 +1,5 @@
 # Portfolio
-A personal portfolio website for Osman Adam, a junior web developer based in Pau, France. It showcases his professional profile, skills, and three main projects (Orthalist, a dashboard template, and a WhatsApp contact form) with case study pages for each.
+Personal portfolio of Osman Adam — Freelance Web Developer based in Pau, France, building websites and web apps since 2019, after training at Simplon in Pau in 2018. JavaScript, PHP/MySQL, WordPress and AI integration. It showcases his professional profile, skills, and three main projects (Orthalist, a dashboard template, and a WhatsApp contact form) with case study pages for each.
 
 ### Stack
 - **Language(s):** HTML (56%), CSS (22%), SCSS (21%), JavaScript (1.6%)
